@@ -1,221 +1,104 @@
-# Awesome FOSS Game Engines
+# Awesome FOSS Game Engines with Editors
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated, cross-language catalog of open-source engines and engine-grade frameworks for building games.
+A curated catalog of open-source game engines that include an integrated editor or a practical, first-party visual authoring tool.
 
-> **Scope:** Entries are reusable development engines, frameworks, or foundational engine components—not finished games or proprietary products. "FOSS" means the project is source-available under a public, redistributable license. Licensing can contain asset, commercial, or platform exceptions, so confirm the exact terms before shipping.
+> **Editor rule:** Library-only APIs, graphics/physics components, and engines without a bundled or officially supported editor are not included. Editor quality and licensing change between releases, so verify the exact license and platform support before shipping.
 
 ## Contents
 
-- [C](#c)
-- [C++](#c-1)
-- [Rust](#rust)
-- [C# and .NET](#c-and-net)
-- [Java and Kotlin](#java-and-kotlin)
-- [JavaScript and TypeScript](#javascript-and-typescript)
-- [Python](#python)
-- [Go](#go)
-- [Lua](#lua)
-- [Haxe](#haxe)
-- [Zig](#zig)
-- [Ruby](#ruby)
-- [Dart and Flutter](#dart-and-flutter)
-- [Pascal](#pascal)
-- [Nim](#nim)
-- [Objective-C](#objective-c)
-- [Graphics, Physics, Audio, and AI](#graphics-physics-audio-and-ai)
+- [Cross-Platform 3D Engines](#cross-platform-3d-engines)
+- [Cross-Platform 2D Engines](#cross-platform-2d-engines)
+- [Visual and Beginner-Friendly Engines](#visual-and-beginner-friendly-engines)
+- [Retro and Fantasy Consoles](#retro-and-fantasy-consoles)
+- [Programming-Language Ecosystems](#programming-language-ecosystems)
+- [Engine Editors and Authoring Tools](#engine-editors-and-authoring-tools)
+- [Validation](#validation)
 - [Contributing](#contributing)
 
-## C
+## Cross-Platform 3D Engines
 
-| Engine | License | Description |
-| --- | --- | --- |
-| [raylib](https://github.com/raysan5/raylib) | Zlib | A beginner-friendly, single-file-oriented C library for 2D/3D graphics, audio, input, timing, and windowing. |
-| [orx](https://github.com/orx/orx) | Zlib | A mature, portable, data-driven 2D engine with a scene system, physics integration, animation, scripting hooks, and editor support. |
-| [Flecs](https://github.com/SanderMertens/flecs) | MIT | A fast, portable entity-component-system library for C and C++ that can serve as the core of games and simulations. |
-| [Corange](https://github.com/orangeduck/Corange) | See project | A compact, experimental C99 engine covering rendering, physics, audio, and asset loading. |
-| [Allegro](https://github.com/liballeg/allegro5) | Zlib | A cross-platform C multimedia library for 2D games and applications, including graphics, audio, input, fonts, and primitives. |
-| [SDL](https://github.com/libsdl-org/SDL) | Zlib | The foundational cross-platform C library for windows, rendering, input, audio, threads, and native platform integration. |
-| [Box2D](https://github.com/erincatto/box2d) | MIT | A production-oriented 2D rigid-body physics engine for collisions, joints, vehicles, sensors, and character motion. |
-
-## C++
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Godot](https://github.com/godotengine/godot) | MIT | A complete, scene-based 2D and 3D engine with GDScript, C#, C++, visual scripting, editor tools, networking, and export targets. |
-| [O3DE](https://github.com/o3de/o3de) | Apache-2.0 | A modular, cross-platform 3D engine and editor originally derived from Lumberyard, aimed at games and high-fidelity simulations. |
-| [OGRE](https://github.com/OGRECave/ogre) | MIT | A scene-oriented 3D rendering engine for C++, Python, C#, and Java applications. |
-| [Urho3D](https://github.com/urho3d/Urho3D) | MIT | A lightweight, cross-platform 2D/3D engine with an editor, AngelScript and Lua bindings, and modern C++ APIs. |
-| [Cocos2d-x](https://github.com/cocos2d/cocos2d-x) | MIT | A mature C++ 2D engine with scene management, actions, sprites, animation, UI, particle systems, and mobile deployment. |
-| [Cocos Engine](https://github.com/cocos/cocos-engine) | MIT | The TypeScript-based runtime for Cocos Creator, combining scene editing, WebGL/WebGPU rendering, animation, physics, and assets. |
-| [nCine](https://github.com/nCine/nCine) | MIT | A modern C++ cross-platform 2D game engine and application framework built around Lua scripting and a concrete graphics API. |
-| [Cinder](https://github.com/cinder/Cinder) | BSD | A C++ framework for interactive 3D/2D graphics, media, rendering, and real-time applications. |
-| [openFrameworks](https://github.com/openframeworks/openFrameworks) | MIT | A cross-platform C++ creative-coding toolkit with graphics, audio, video, sensors, networking, and game-oriented utilities. |
-| [Torque 3D](https://github.com/GarageGames/Torque3D) | MIT | A complete 3D game engine and editor for first-person, racing, and networked games, using TorqueScript and C++. |
-| [Recoil Engine](https://github.com/beyond-all-reason/spring) | GPL-2.0 | A cross-platform real-time strategy engine descended from Spring RTS, with Lua scripting, networking, and content tooling. |
-| [KlayGE](https://github.com/gongminmin/KlayGE) | GPL-2.0 | A plugin-based, cross-platform 3D engine focused on modern rendering and realistic graphics. |
-| [SuperTuxKart](https://github.com/supertuxkart/stk-code) | GPL-3.0 | A complete 3D kart-racing engine and game implementation that can be extended for racing projects. |
-| [Jolt Physics](https://github.com/jrouwe/JoltPhysics) | MIT | A multi-core-friendly C++ rigid-body physics and collision library used by modern 3D games and simulations. |
-| [Bullet](https://github.com/bulletphysics/bullet3) | Zlib | A 3D collision detection and rigid-, soft-body, and multi-physics SDK for games and VR. |
-| [RecastNavigation](https://github.com/recastnavigation/recastnavigation) | Zlib | An industry-standard navigation-mesh and pathfinding toolkit for 3D characters and crowds. |
-
-## Rust
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Bevy](https://github.com/bevyengine/bevy) | MIT/Apache-2.0 | A refreshingly simple data-oriented ECS engine for 2D/3D games, assets, rendering, UI, and tooling. |
-| [Fyrox](https://github.com/FyroxEngine/Fyrox) | MIT | A complete 2D/3D Rust engine with a visual editor, scene graph, renderer, physics, animation, sound, and scripting. |
-| [macroquad](https://github.com/not-fl3/macroquad) | Apache-2.0 | A compact cross-platform Rust engine inspired by simple 2D frameworks, with graphics, input, audio, and text. |
-| [ggez](https://github.com/ggez/ggez) | MIT | A lightweight Rust 2D engine for quickly building games with graphics, image loading, input, audio, and a game loop. |
-| [Piston](https://github.com/PistonDevelopers/piston) | MIT | A modular Rust game engine and ecosystem built around reusable graphics, windowing, event, and math components. |
-| [Tetra](https://github.com/17cupsofcoffee/tetra) | MIT | A small, easy-to-use Rust 2D framework inspired by XNA and MonoGame. |
-| [bracket-lib](https://github.com/amethyst/bracket-lib) | MIT | A roguelike toolkit with terminals, tiles, field-of-view, pathfinding, console rendering, and random map helpers. |
-| [pixels](https://github.com/parasyte/pixels) | MIT | A tiny hardware-accelerated pixel framebuffer for building 2D games and direct-pixel rendering in Rust. |
-| [Rapier](https://github.com/dimforge/rapier) | Apache-2.0 | A performance-oriented Rust 2D/3D rigid-body and collision physics engine with ecosystem bindings. |
-
-## C# and .NET
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [MonoGame](https://github.com/MonoGame/MonoGame) | Ms-PL | A mature, cross-platform C# implementation of the XNA-style API for desktop, mobile, and console games. |
-| [Stride](https://github.com/stride3d/stride) | MIT | A free C# 2D/3D engine and editor with a modern renderer, asset pipeline, physics, and visual scripting. |
-| [FNA](https://github.com/FNA-XNA/FNA) | Microsoft Public-style / Zlib | An accuracy-focused, maintained XNA4 reimplementation for open platforms and modern C#. |
-| [Duality](https://github.com/AdamsLair/duality) | MIT | A component-based 2D .NET engine with a visual editor, live reload, and modular plugins. |
-| [Nez](https://github.com/prime31/Nez) | MIT | A 2D framework and collection of scene, entity, camera, UI, physics, and renderer helpers for MonoGame/FNA. |
-| [FlatRedBall](https://github.com/vchelaru/FlatRedBall) | MIT | A productivity-focused 2D/3D C# engine and editor for rapid cross-platform game development. |
-
-## Java and Kotlin
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [libGDX](https://github.com/libgdx/libgdx) | Apache-2.0 | A mature Java/Kotlin cross-platform 2D/3D framework for desktop, Android, iOS, and web builds. |
-| [jMonkeyEngine](https://github.com/jMonkeyEngine/jmonkeyengine) | BSD-3-Clause | A complete Java 3D engine and editor for scene authoring, rendering, physics, animation, assets, and deployment. |
-| [LWJGL](https://github.com/LWJGL/lwjgl3) | BSD-3-Clause | Java bindings for OpenGL, Vulkan, OpenAL, OpenCL, windowing, input, VR, and other native game APIs. |
-| [FXGL](https://github.com/AlmasB/FXGL) | MIT | A Java/JavaFX/Kotlin game library for 2D scene, entity, input, UI, animation, physics, and rapid game creation. |
-| [JBox2D](https://github.com/jbox2d/jbox2d) | Zlib | A native Java port of Box2D and LiquidFun for 2D rigid-body and fluid physics. |
-| [Minestom](https://github.com/Minestom/Minestom) | Apache-2.0 | A lightweight Java voxel-server framework for custom Minecraft-compatible game servers and worlds. |
-| [KorGE](https://github.com/korlibs/korge) | Custom free license | A Kotlin Multiplatform 2D engine for JVM, Android, iOS, desktop, and web, with an asset pipeline and UI toolkit. |
-
-## JavaScript and TypeScript
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Phaser](https://github.com/phaserjs/phaser) | MIT | A full HTML5 2D framework for desktop and mobile browsers, covering WebGL/Canvas rendering, physics, input, animation, and audio. |
-| [PixiJS](https://github.com/pixijs/pixijs) | MIT | A fast 2D WebGL/WebGPU rendering engine for sprites, filters, text, graphics, and rich interactive content. |
-| [Babylon.js](https://github.com/BabylonJS/Babylon.js) | Apache-2.0 | A full browser 3D engine with WebGL/WebGPU rendering, scene tools, physics, animation, assets, XR, and editor integrations. |
-| [Three.js](https://github.com/mrdoob/three.js) | MIT | A widely used WebGL/WebGPU 3D rendering library used as the foundation for browser games and interactive 3D worlds. |
-| [Excalibur.js](https://github.com/excaliburjs/Excalibur) | BSD-2-Clause | A TypeScript-first browser 2D engine with actors, scenes, collision, animation, cameras, input, and level tooling. |
-| [Kontra.js](https://github.com/straker/kontra) | MIT | A deliberately tiny JavaScript 2D micro-engine optimized for small games and js13k-style projects. |
-| [MelonJS](https://github.com/melonjs/melonjs) | MIT | A modern 2D HTML5 engine with WebGL/WebGPU rendering, Tiled maps, glTF, physics, animation, and WebAudio. |
-| [PlayCanvas](https://github.com/playcanvas/engine) | MIT | A collaborative WebGL/WebGPU engine for browser 3D games, entities, physics, assets, animation, XR, and cloud publishing. |
-| [Kaboom.js](https://github.com/replit/kaboom) | MIT | A simple JavaScript/TypeScript 2D library for rapid browser game prototypes and small projects. |
-| [p5.js](https://github.com/processing/p5.js) | LGPL-2.1 | A browser creative-coding platform for graphics, interaction, sound, and small game projects. |
-| [A-Frame](https://github.com/aframevr/aframe) | MIT | A declarative WebXR and 3D browser framework built on Three.js for spatial games and experiences. |
-
-## Python
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Pygame](https://github.com/pygame/pygame) | LGPL-2.1 | A cross-platform Python multimedia library built on SDL for 2D graphics, sprites, input, audio, and event loops. |
-| [Pygame Zero](https://github.com/lordmauve/pgzero) | LGPL-3.0 | A zero-boilerplate Pygame-based framework for teaching and quickly creating Python 2D games. |
-| [Arcade](https://github.com/pythonarcade/arcade) | MIT | A modern Python 2D engine for sprites, physics, view management, GUI, OpenGL rendering, and sound. |
-| [Pyxel](https://github.com/kitao/pyxel) | Custom free license | A retro 8/16-bit style Python game engine for pixel graphics, tiles, music, input, and tiny builds. |
-| [Ren'Py](https://github.com/renpy/renpy) | MIT | A visual-novel engine with dialogue scripting, choices, assets, animations, saves, and desktop/mobile/web publishing. |
-| [Panda3D](https://github.com/panda3d/panda3d) | BSD | A full Python/C++ 3D engine with scene graphs, rendering, physics integration, audio, GUI, and cross-platform builds. |
-| [ursina](https://github.com/pokepetter/ursina) | MIT | A lightweight Python 3D engine built on Panda3D, with entities, components, UI, models, and a simple scene API. |
-| [pyglet](https://github.com/pyglet/pyglet) | BSD-3-Clause | A pure-Python windowing and multimedia framework for 2D/3D games and visually rich applications. |
-| [Harfang 3D](https://github.com/harfang3d/harfang3d) | LGPL-3.0 | A cross-platform C++/Python 3D framework for rendering, scene management, assets, physics, and visual applications. |
-
-## Go
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Ebitengine](https://github.com/hajimehoshi/ebiten) | Apache-2.0 | A simple, dead-simple 2D Go engine with graphics, input, audio, shaders, and desktop/mobile/web exports. |
-| [Oak](https://github.com/oakmound/oak) | Apache-2.0 | A pure-Go 2D engine with scenes, entities, events, rendering, collision, audio, and a modular game loop. |
-| [Engi](https://github.com/EngoEngine/engo) | MIT | A Go ECS-based 2D/3D framework for scenes, entities, rendering, input, audio, physics, and cross-platform builds. |
-
-## Lua
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [LÖVE](https://github.com/love2d/love) | Zlib | A popular Lua 2D framework with graphics, audio, physics, input, filesystem, and desktop/mobile support. |
-| [Solar2D](https://github.com/coronalabs/corona) | MIT | A cross-platform Lua 2D engine for rapid mobile, desktop, and embedded game development. |
-| [Defold](https://github.com/defold/defold) | Custom free license | A component-based 2D/3D engine for desktop, console, mobile, and web, with Lua scripting and a visual editor. |
-
-## Haxe
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [HaxeFlixel](https://github.com/HaxeFlixel/flixel) | MIT | A cross-platform Haxe 2D engine with states, sprites, tilemaps, cameras, collision, UI, and publishing targets. |
-| [Kha](https://github.com/Kode/Kha) | Zlib | An ultra-portable Haxe multimedia framework with low-level graphics, audio, input, networking, and shaders. |
-| [Heaps](https://github.com/HeapsIO/heaps) | MIT | A high-performance Haxe 2D/3D framework for rendering, scenes, particles, animation, UI, and native/HTML5 targets. |
-| [OpenFL](https://github.com/openfl/openfl) | MIT | A cross-platform Haxe toolkit inspired by Flash/AIR APIs for 2D graphics, assets, input, sound, and publishing. |
-
-## Zig
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Mach](https://github.com/hexops/mach) | MIT/Apache-2.0 | A Zig ECS and graphics toolkit for 2D/3D games, GPU rendering, assets, networking, and desktop/web builds. |
-| [zig-gamedev](https://github.com/michal-z/zig-gamedev) | MIT | A modular collection of Zig libraries for graphics, shaders, direct integration, physics, audio, and game samples. |
-
-## Ruby
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Gosu](https://github.com/gosu/gosu) | MIT-style | A compact Ruby/C++ 2D library for windows, graphics, input, audio, fonts, and a direct game loop. |
-
-## Dart and Flutter
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Flame](https://github.com/flame-engine/flame) | MIT | A modular, ECS-friendly 2D game engine for Flutter and Dart with sprites, collisions, cameras, input, and animation. |
-| [Bonfire](https://github.com/RafaelBarbosatec/bonfire) | MIT | A 2D Flame-based engine for top-down and platform games, NPCs, tiles, dialogue, collisions, lighting, and maps. |
-
-## Pascal
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Castle Game Engine](https://github.com/castle-engine/castle-engine) | LGPL-2.0+ | A cross-platform Pascal 2D/3D engine with a visual editor, glTF/X3D support, UI, physics, animation, and mobile/console/web targets. |
-
-## Nim
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Nico](https://github.com/ftsf/nico) | MIT | A PICO-8-inspired Nim game framework for small retro 2D games, with graphics, input, maps, and audio. |
-
-## Objective-C
-
-| Engine | License | Description |
-| --- | --- | --- |
-| [Cocos2d-ObjC](https://github.com/cocos2d/cocos2d-objc) | MIT | A mature Objective-C 2D engine for Apple platforms, with scenes, sprites, actions, effects, and particle systems. |
-
-## Graphics, Physics, Audio, and AI
-
-| Project | Category | License | Description |
+| Engine | Language | License | Editor |
 | --- | --- | --- | --- |
-| [Chipmunk2D](https://github.com/slembcke/Chipmunk2D) | Physics | MIT | A fast and lightweight 2D rigid-body physics library. |
-| [LiquidFun](https://github.com/google/liquidfun) | Physics | Zlib | A 2D Box2D extension for particles, fluids, soft bodies, and destroyable environments. |
-| [Soloud](https://github.com/jarikomppa/soloud) | Audio | Zlib | A portable game audio engine for WAV, streaming, effects, filters, voices, and 3D positioning. |
-| [FastNoiseLite](https://github.com/Auburn/FastNoiseLite) | Procedural | MIT | Portable noise generation for terrain, textures, procedural maps, shaders, and simulations. |
+| [Godot](https://github.com/godotengine/godot) | C++, GDScript, C# | MIT | Full scene, node, animation, tilemap, shader, and resource editor; includes visual scripting. |
+| [O3DE](https://github.com/o3de/o3de) | C++, Lua | Apache-2.0 | Large-scale Editor with scene authoring, terrain, materials, animation, entities, and asset workflows. |
+| [Flax Engine](https://github.com/FlaxEngine/FlaxEngine) | C#, C++ | Custom | Complete 3D editor with scene, terrain, material, animation, UI, particles, and visual scripting. |
+| [NeoAxis](https://github.com/NeoAxis/NeoAxisEngine) | C#, C++ | Custom | Visual Studio-style 3D editor with scene, UI, map, character, material, and scripting tools. |
+| [Torque 3D](https://github.com/GarageGames/Torque3D) | C++, TorqueScript | MIT | World editor with terrain, scene objects, materials, GUI authoring, and mission editing. |
+| [jMonkeyEngine](https://github.com/jMonkeyEngine/jmonkeyengine) | Java | BSD-3-Clause | SDK built on NetBeans with scene editing, asset conversion, Nifty GUI, debugging, and project management. |
+| [UPBGE](https://github.com/UPBGE/upbge) | C++, Python | GPL | Blender-integrated editor and logic system for real-time 3D scenes, animation, materials, and game logic. |
+
+## Cross-Platform 2D Engines
+
+| Engine | Language | License | Editor |
+| --- | --- | --- | --- |
+| [Defold](https://github.com/defold/defold) | Lua | Custom | Desktop editor for collections, scenes, components, sprites, tiles, UI, assets, debugging, and builds. |
+| [GDevelop](https://github.com/4ian/GDevelop) | JavaScript, events | Custom | Drag-and-drop event editor, scene editor, tilemap editor, UI, behavior, and project/extension management tools. |
+| [Ren'Py](https://github.com/renpy/renpy) | Python | MIT | Project launcher and script editor workflow with character, dialogue, image, choice, save, and build tools. |
+| [Pyxel](https://github.com/kitao/pyxel) | Python | Custom | Built-in Pyxel Editor for sprite, tilemap, sound, music, and Python project workflows. |
+| [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | LGPL-2.0+ | Visual editor for scenes, physics, navigation, UI, animations, glTF/X3D assets, and project publishing. |
+| [GB Studio](https://github.com/chrismaltby/gb-studio) | JavaScript, C | MIT | Drag-and-drop editor for Game Boy scenes, actors, music, dialogue, menus, scripts, and cartridge export. |
+| [Solar2D](https://github.com/coronalabs/corona) | Lua | MIT | Corona Simulator with live preview, device testing, project debugging, and an asset/content workflow. |
+
+## Visual and Beginner-Friendly Engines
+
+| Engine | Language | License | Editor |
+| --- | --- | --- | --- |
+| [Ct.js](https://github.com/ct-js/ct-js) | JavaScript | MIT | Desktop visual editors for rooms, assets, templates, typography, UI, particles, tiles, and code-backed behavior. |
+| [microStudio](https://github.com/pmgl/microstudio) | JavaScript, Python, Lua | MIT | Browser IDE with code, sprite, map, sound, and music editors plus immediate project execution. |
+| [Wick Editor](https://github.com/Wicklets/wick-editor) | JavaScript | GPL-3.0 | Browser-based timeline, canvas, scripting, asset, clip, and animation editor for games and interactive content. |
+| [ENIGMA](https://github.com/enigma-dev/enigma-dev) | C++, EDL | GPL-style | LateralGM IDE plus room, object, sprite, background, sound, font, and global game-setting editors. |
+| [TIC-80](https://github.com/nesbox/TIC-80) | Lua, JS, C, Python, others | MIT | Integrated code, sprite, map, sound, music, and cartridge editors inside the fantasy-console environment. |
+| [FlatRedBall](https://github.com/vchelaru/FlatRedBall) | C# | MIT | Visual game editor with screens, entities, scenes, collision, UI, glue, and code project generation. |
+| [Stride](https://github.com/stride3d/stride) | C# | MIT | Game Studio editor for scenes, assets, materials, physics, animation, scripts, UI, and building. |
+| [Fyrox](https://github.com/FyroxEngine/Fyrox) | Rust | MIT | Integrated editor for scene nodes, assets, materials, animations, physics, UI, and visual debugging. |
+
+## Retro and Fantasy Consoles
+
+| Engine | Language | License | Editor |
+| --- | --- | --- | --- |
+| [TIC-80](https://github.com/nesbox/TIC-80) | Lua and others | MIT | Code, sprite, map, sound, and music tools in one cartridge-oriented environment. |
+| [GB Studio](https://github.com/chrismaltby/gb-studio) | JavaScript, C | MIT | Visual scene, actor, trigger, menu, music, dialogue, and export editors for Game Boy games. |
+| [Pyxel](https://github.com/kitao/pyxel) | Python | Custom | Pixel, tilemap, sound, and music editor for a retro Python game environment. |
+| [microStudio](https://github.com/pmgl/microstudio) | JavaScript, Python, Lua | MIT | Browser sprite, map, code, sound, and music tools with instant preview. |
+
+## Programming-Language Ecosystems
+
+| Engine | Language | License | Editor |
+| --- | --- | --- | --- |
+| [Defold](https://github.com/defold/defold) | Lua | Custom | Visual scene/component editor plus Lua scripts and asset pipeline. |
+| [GDevelop](https://github.com/4ian/GDevelop) | JavaScript/events | Custom | Event and scene editors with no-code behavior and visual project tools. |
+| [Godot](https://github.com/godotengine/godot) | C++, GDScript, C# | MIT | Complete scene and resource editor for GDScript, C++, C#, UI, animation, and assets. |
+| [Pyxel](https://github.com/kitao/pyxel) | Python | Custom | Pixel, map, music, and sound asset editors bundled with the runtime. |
+| [Ren'Py](https://github.com/renpy/renpy) | Python | MIT | Visual-novel project launcher and script authoring environment. |
+| [Ct.js](https://github.com/ct-js/ct-js) | JavaScript | MIT | Desktop visual editor for rooms, assets, UI, particles, and templates. |
+| [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | LGPL-2.0+ | Full 2D/3D visual scene editor and asset workflow. |
+
+## Engine Editors and Authoring Tools
+
+These are editor-first additions that deserve separate discovery:
+
+| Tool | Base Engine | License | Role |
+| --- | --- | --- | --- |
+| [Tiled](https://github.com/mapeditor/tiled) | Engine-independent | GPL/BSD | Tilemap, object, image, and terrain editor used by many engines. |
+| [TrenchBroom](https://github.com/TrenchBroom/TrenchBroom) | Quake-style engines | GPL-3.0 | Level editor for BSP-based and compatible source games. |
+| [RPG Paper Maker](https://github.com/RPG-Paper-Maker/RPG-Paper-Maker) | RPG Paper Maker | MIT | 2D/3D role-playing game editor for maps, events, characters, UI, and assets. |
 
 ## Validation
 
-The repository links were checked against GitHub, and each entry was matched to project metadata or its canonical public repository. This catalog was last checked on 2026-12-14.
+The GitHub and GitLab links above were checked on 2026-12-14. Repository-level licensing can be a custom engine license rather than a standard SPDX code, especially for O3DE-adjacent or commercial-source projects.
 
-- MIT/Apache/BSD/Zlib and similarly clear licenses are shown by SPDX identifier where identifiable.
-- "Custom free license" indicates that the project publishes its own public license and does not expose a standard SPDX license through GitHub metadata.
-- "See project" indicates that the project distributes multiple or repository-specific licensing details.
-- "MIT-style" or "BSD" is shorthand for a project-specific license closely matching that family; read the canonical repository before redistribution.
+Entries marked **Custom** should be checked for redistribution, publishing, and commercial-use clauses in the canonical repository. Entries marked MIT, GPL, BSD, Apache, Zlib, or LGPL use the project-wide license when identifiable.
 
 ## Contributing
 
-Contributions are welcome. Additions should:
+Contributions are welcome when they meet all of these rules:
 
-1. Be reusable engines or engine-grade frameworks, not only individual games.
-2. Link to the canonical public repository or official project site.
-3. Use a redistributable open-source or explicitly public free license.
-4. Include the primary language, platforms, license, and a factual two-sentence description when needed.
-5. Avoid duplicate entries and abandoned bindings unless the project is historically significant.
+1. The project is reusable as a game engine, editor, or engine-specific authoring suite.
+2. It provides a bundled editor or an officially supported, practical editor.
+3. The project has a redistributable open-source or explicitly public free license.
+4. The canonical repository and editor status are linked and verified.
+5. The description identifies the editor's actual features rather than merely saying "editor available."
 
-Sort entries alphabetically within each table, keep descriptions factual, and verify every link and license from the canonical source.
+Sort entries alphabetically within each table and avoid library-only, proprietary, placeholder, or archived projects unless their editor remains a stable historical alternative.
