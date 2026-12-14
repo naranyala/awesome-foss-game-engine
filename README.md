@@ -4,6 +4,8 @@
 
 A curated catalog of open-source game engines that include an integrated editor or a practical, first-party visual authoring tool.
 
+Catalog coverage includes complete 2D/3D engines, visual no-code tools, retro consoles, open-world RPG tooling, and engine-specific level editors.
+
 > **Editor rule:** Library-only APIs, graphics/physics components, and engines without a bundled or officially supported editor are not included. Editor quality and licensing change between releases, so verify the exact license and platform support before shipping.
 
 ## Contents
@@ -28,6 +30,10 @@ A curated catalog of open-source game engines that include an integrated editor 
 | [Torque 3D](https://github.com/GarageGames/Torque3D) | C++, TorqueScript | MIT | World editor with terrain, scene objects, materials, GUI authoring, and mission editing. |
 | [jMonkeyEngine](https://github.com/jMonkeyEngine/jmonkeyengine) | Java | BSD-3-Clause | SDK built on NetBeans with scene editing, asset conversion, Nifty GUI, debugging, and project management. |
 | [UPBGE](https://github.com/UPBGE/upbge) | C++, Python | GPL | Blender-integrated editor and logic system for real-time 3D scenes, animation, materials, and game logic. |
+| [Cocos Creator](https://github.com/cocos/cocos-engine) | C++, TypeScript | MIT | Scene, node, animation, physics, particle, UI, shader, and cross-platform asset editor for 2D/3D instant games. |
+| [Lumix Engine](https://github.com/nem0/LumixEngine) | C++ | MIT | Studio editor with scene, terrain, material, animation, C++ scripting, and an asset-inspection workflow. |
+| [Red Eclipse](https://github.com/redeclipse/base) | C++, CubeScript | GPL-style | In-game 3D map editor, entity placement, lighting, and level workflow for an FPS engine. |
+| [OpenRA](https://github.com/OpenRA/OpenRA) | C# | GPL-3.0 | Mod SDK and map editor for creating RTS rules, maps, actors, terrain, missions, and asset packages. |
 
 ## Cross-Platform 2D Engines
 
@@ -40,6 +46,9 @@ A curated catalog of open-source game engines that include an integrated editor 
 | [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | LGPL-2.0+ | Visual editor for scenes, physics, navigation, UI, animations, glTF/X3D assets, and project publishing. |
 | [GB Studio](https://github.com/chrismaltby/gb-studio) | JavaScript, C | MIT | Drag-and-drop editor for Game Boy scenes, actors, music, dialogue, menus, scripts, and cartridge export. |
 | [Solar2D](https://github.com/coronalabs/corona) | Lua | MIT | Corona Simulator with live preview, device testing, project debugging, and an asset/content workflow. |
+| [Cocos Creator](https://github.com/cocos/cocos-engine) | C++, TypeScript | MIT | 2D/3D scene, component, animation, UI, particle, physics, and prefab editors for cross-platform publishing. |
+| [EasyRPG](https://github.com/EasyRPG/Editor) | C++, Qt | GPL-3.0 | RPG editor for maps, events, database records, battles, assets, and RPG Maker 2000/2003 project compatibility. |
+| [Simutrans](https://github.com/simutrans/simutrans) | C++ | Artistic/GPL-style | In-game world, transport-network, map, and scenario editing tools for a reusable transportation engine. |
 
 ## Visual and Beginner-Friendly Engines
 
@@ -50,6 +59,7 @@ A curated catalog of open-source game engines that include an integrated editor 
 | [Wick Editor](https://github.com/Wicklets/wick-editor) | JavaScript | GPL-3.0 | Browser-based timeline, canvas, scripting, asset, clip, and animation editor for games and interactive content. |
 | [ENIGMA](https://github.com/enigma-dev/enigma-dev) | C++, EDL | GPL-style | LateralGM IDE plus room, object, sprite, background, sound, font, and global game-setting editors. |
 | [TIC-80](https://github.com/nesbox/TIC-80) | Lua, JS, C, Python, others | MIT | Integrated code, sprite, map, sound, music, and cartridge editors inside the fantasy-console environment. |
+| [EasyRPG](https://github.com/EasyRPG/Editor) | C++, Qt | GPL-3.0 | Map, event, database, battle, tileset, and resource editors for RPG Maker-style projects. |
 | [FlatRedBall](https://github.com/vchelaru/FlatRedBall) | C# | MIT | Visual game editor with screens, entities, scenes, collision, UI, glue, and code project generation. |
 | [Stride](https://github.com/stride3d/stride) | C# | MIT | Game Studio editor for scenes, assets, materials, physics, animation, scripts, UI, and building. |
 | [Fyrox](https://github.com/FyroxEngine/Fyrox) | Rust | MIT | Integrated editor for scene nodes, assets, materials, animations, physics, UI, and visual debugging. |
@@ -74,6 +84,7 @@ A curated catalog of open-source game engines that include an integrated editor 
 | [Ren'Py](https://github.com/renpy/renpy) | Python | MIT | Visual-novel project launcher and script authoring environment. |
 | [Ct.js](https://github.com/ct-js/ct-js) | JavaScript | MIT | Desktop visual editor for rooms, assets, UI, particles, and templates. |
 | [Castle Game Engine](https://github.com/castle-engine/castle-engine) | Pascal | LGPL-2.0+ | Full 2D/3D visual scene editor and asset workflow. |
+| [EasyRPG](https://github.com/EasyRPG/Editor) | C++, Qt | GPL-3.0 | A full RPG authoring suite with maps, events, database, battles, and engine-compatible exports. |
 
 ## Engine Editors and Authoring Tools
 
@@ -83,7 +94,7 @@ These are editor-first additions that deserve separate discovery:
 | --- | --- | --- | --- |
 | [Tiled](https://github.com/mapeditor/tiled) | Engine-independent | GPL/BSD | Tilemap, object, image, and terrain editor used by many engines. |
 | [TrenchBroom](https://github.com/TrenchBroom/TrenchBroom) | Quake-style engines | GPL-3.0 | Level editor for BSP-based and compatible source games. |
-| [RPG Paper Maker](https://github.com/RPG-Paper-Maker/RPG-Paper-Maker) | RPG Paper Maker | MIT | 2D/3D role-playing game editor for maps, events, characters, UI, and assets. |
+| [OpenMW-CS](https://github.com/OpenMW/openmw) | OpenMW | GPL-3.0 | World, cell, dialog, record, quest, object, and asset editor for open-world RPG projects. |
 
 ## Validation
 
