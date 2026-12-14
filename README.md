@@ -42,6 +42,8 @@ Discovery is informed by community references such as [GameFromScratch's open-so
 | [Crown](https://github.com/crownengine/crown) | C++ | Custom | Level editor, resource compiler, scene and unit authoring tools, and Lua/C++-based runtime workflows. |
 | [Prowl](https://github.com/ProwlEngine/Prowl) | C# | MIT | Unity-inspired editor with scene hierarchy, inspector, project browser, game view, assets, and C# scripting. |
 | [Wisko Engine](https://github.com/MrWisko/Wisko-Engine) | C# | Apache-2.0 | Visual scene editor, Lua scripting, animation, physics, asset tools, and cross-platform C# project support. |
+| [Esoterica](https://github.com/BobbyAnguelov/Esoterica) | C++ | MIT | Prototype engine with basic resource and level editors, animation graph tooling, ragdoll editing, and a Dear ImGui-based tool framework. |
+| [Doriax](https://github.com/doriaxengine/doriax) | C++ | MIT | Desktop visual editor for 2D/3D/UI scenes, ECS resources, Lua/C++ scripting, animation, play mode, and standalone project export. |
 
 ## Cross-Platform 2D Engines
 
