@@ -6,6 +6,8 @@ A curated catalog of open-source game engines that include an integrated editor 
 
 Catalog coverage includes complete 2D/3D engines, visual no-code tools, retro consoles, open-world RPG tooling, and engine-specific level editors.
 
+Discovery is informed by community references such as [GameFromScratch's open-source engine coverage](https://gamefromscratch.com/open-source-game-engines/), followed by canonical repository and license verification.
+
 > **Editor rule:** Library-only APIs, graphics/physics components, and engines without a bundled or officially supported editor are not included. Editor quality and licensing change between releases, so verify the exact license and platform support before shipping.
 
 ## Contents
@@ -34,6 +36,12 @@ Catalog coverage includes complete 2D/3D engines, visual no-code tools, retro co
 | [Lumix Engine](https://github.com/nem0/LumixEngine) | C++ | MIT | Studio editor with scene, terrain, material, animation, C++ scripting, and an asset-inspection workflow. |
 | [Red Eclipse](https://github.com/redeclipse/base) | C++, CubeScript | GPL-style | In-game 3D map editor, entity placement, lighting, and level workflow for an FPS engine. |
 | [OpenRA](https://github.com/OpenRA/OpenRA) | C# | GPL-3.0 | Mod SDK and map editor for creating RTS rules, maps, actors, terrain, missions, and asset packages. |
+| [ezEngine](https://github.com/ezEngine/ezEngine) | C++ | MIT | Feature-rich editor with scene authoring, visual scripting, C++ project generation, assets, and modular engine plugins. |
+| [rbfx](https://github.com/rbfx/rbfx) | C++17 | MIT | Urho3D-derived WYSIWYG editor for scenes, resources, animation, components, scripting, and cross-platform projects. |
+| [Overload](https://github.com/Overload-Technologies/Overload) | C++, Lua | MIT | OvEditor provides scene editing, components, materials, assets, debugging, and Lua-scripted project workflows. |
+| [Crown](https://github.com/crownengine/crown) | C++ | Custom | Level editor, resource compiler, scene and unit authoring tools, and Lua/C++-based runtime workflows. |
+| [Prowl](https://github.com/ProwlEngine/Prowl) | C# | MIT | Unity-inspired editor with scene hierarchy, inspector, project browser, game view, assets, and C# scripting. |
+| [Wisko Engine](https://github.com/MrWisko/Wisko-Engine) | C# | Apache-2.0 | Visual scene editor, Lua scripting, animation, physics, asset tools, and cross-platform C# project support. |
 
 ## Cross-Platform 2D Engines
 
@@ -49,6 +57,10 @@ Catalog coverage includes complete 2D/3D engines, visual no-code tools, retro co
 | [Cocos Creator](https://github.com/cocos/cocos-engine) | C++, TypeScript | MIT | 2D/3D scene, component, animation, UI, particle, physics, and prefab editors for cross-platform publishing. |
 | [EasyRPG](https://github.com/EasyRPG/Editor) | C++, Qt | GPL-3.0 | RPG editor for maps, events, database records, battles, assets, and RPG Maker 2000/2003 project compatibility. |
 | [Simutrans](https://github.com/simutrans/simutrans) | C++ | Artistic/GPL-style | In-game world, transport-network, map, and scenario editing tools for a reusable transportation engine. |
+| [Adventure Game Studio](https://github.com/adventuregamestudio/ags) | C++, AGS Script | Custom | Integrated point-and-click adventure editor for rooms, characters, inventory, dialogue, sprite, audio, and script assets. |
+| [Detonator](https://github.com/ensisoft/detonator) | C++ | GPL-3.0 | 2D scene editor and runtime with entities, components, animation, resources, scripting, and project workspaces. |
+| [o2](https://github.com/o2-engine/o2) | C++, JavaScript | MIT | Visual WYSIWYG 2D scene editor with actors, components, UI, resources, animation, and JavaScript scripting. |
+| [Pyrite64](https://github.com/HailToDodongo/pyrite64) | C++ | MIT | N64 engine and editor with scene, entity, resource, and project workflows built around libdragon and tiny3d. |
 
 ## Visual and Beginner-Friendly Engines
 
@@ -60,6 +72,10 @@ Catalog coverage includes complete 2D/3D engines, visual no-code tools, retro co
 | [ENIGMA](https://github.com/enigma-dev/enigma-dev) | C++, EDL | GPL-style | LateralGM IDE plus room, object, sprite, background, sound, font, and global game-setting editors. |
 | [TIC-80](https://github.com/nesbox/TIC-80) | Lua, JS, C, Python, others | MIT | Integrated code, sprite, map, sound, music, and cartridge editors inside the fantasy-console environment. |
 | [EasyRPG](https://github.com/EasyRPG/Editor) | C++, Qt | GPL-3.0 | Map, event, database, battle, tileset, and resource editors for RPG Maker-style projects. |
+| [Nunu Studio](https://github.com/tentone/nunuStudio) | JavaScript | MIT | Browser-based WebXR/3D scene, hierarchy, inspector, material, animation, and code editor. |
+| [FUDGE](https://github.com/JirkaDellOro/FUDGE) | TypeScript | MIT | Didactic visual game editor and runtime for scenes, nodes, components, assets, controls, and educational projects. |
+| [Dora SSR](https://github.com/IppClub/Dora-SSR) | Lua, C++ | Custom | Rapid-development engine with a built-in web IDE, visual workflow, assets, console, debugging, and device export tools. |
+| [Intersect](https://github.com/AscensionGameDev/Intersect-Engine) | C# | Custom | Multiplayer RPG suite with map, item, class, quest, NPC, spell, and player-management editors. |
 | [FlatRedBall](https://github.com/vchelaru/FlatRedBall) | C# | MIT | Visual game editor with screens, entities, scenes, collision, UI, glue, and code project generation. |
 | [Stride](https://github.com/stride3d/stride) | C# | MIT | Game Studio editor for scenes, assets, materials, physics, animation, scripts, UI, and building. |
 | [Fyrox](https://github.com/FyroxEngine/Fyrox) | Rust | MIT | Integrated editor for scene nodes, assets, materials, animations, physics, UI, and visual debugging. |
